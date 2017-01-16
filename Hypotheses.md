@@ -1,4 +1,4 @@
-Each of the following hypotheses is drawn from a user need.
+Each of the following hypotheses is drawn from a [user need](https://github.com/hmrc/design-language-prototype/wiki/User-needs).
 
 During alpha, we will be exploring a number of options based on these hypotheses.
 
