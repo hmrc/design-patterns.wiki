@@ -1,5 +1,3 @@
-## About the HMRC design language
-
 The HMRC design language will help designers, user researchers and developers design and build more consistent services across HMRC and the rest of government
 
 ## Stages of the project
