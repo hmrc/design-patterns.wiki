@@ -16,4 +16,4 @@ During alpha, we intend to produce a prototype design language. We'll test this 
 
 We hope the existence of this design language will make it easier for HMRC to build consistent service so that our users can understand the services that we are offering them.
 
-We'll be designing solutions around the 13 [user needs](https://github.com/hmrc/design-language-prototype/wiki/User-needs) that we deem to be in-scope for alpha.
+We'll be designing solutions around the 13 [user needs](https://github.com/hmrc/design-language-prototype/wiki/User-needs) and [related hypotheses](https://github.com/hmrc/design-language-prototype/wiki/Hypotheses) that we deem to be in-scope for alpha.
