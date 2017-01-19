@@ -8,7 +8,7 @@ The HMRC design language will help designers, user researchers and developers de
 
 During discovery, we found that there is a lot of unintentional inconsistency throughout the digital services that HMRC had delivered. It's hard for designers and developers to build consistent services because of the wealth of places there are for them to look for design patterns and research related to these patterns.
 
-We identified 16 [user needs](https://github.com/hmrc/design-language-prototype/wiki/User-needs) during discovery.
+We identified [16 user needs](https://github.com/hmrc/design-language-prototype/wiki/User-needs) during discovery.
 
 ### Alpha
 
